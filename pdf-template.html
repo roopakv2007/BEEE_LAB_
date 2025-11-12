@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Download</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .pdf-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .pdf-link {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #667eea;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            display: block;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .pdf-link:hover {
+            background: #667eea;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="pdf-links">
+            <!-- REPLACE PDF_1_HERE WITH ACTUAL PDF NAME -->
+            <a href="IAEEE101 Lab experiments Exp1-3 (1).pdf" download="PDF_1_HERE" class="pdf-link">
+                IAEEE101 Lab experiments Exp1-3 (1).pdf
+            </a>
+            
+            <!-- REPLACE PDF_2_HERE WITH ACTUAL PDF NAME -->
+            <a href="IAEEE101 Lab experiments Exp4-6.pdf" download="PDF_2_HERE" class="pdf-link">
+                IAEEE101 Lab experiments Exp4-6.pdf
+            </a>
+            
+            <!-- REPLACE PDF_3_HERE WITH ACTUAL PDF NAME -->
+            <a href="IAEEE101 Lab experiments Exp 8-9.pdf" download="PDF_3_HERE" class="pdf-link">
+                IAEEE101 Lab experiments Exp 8-9.pdf
+            </a>
+            
+            <!-- REPLACE PDF_4_HERE WITH ACTUAL PDF NAME -->
+            <a href="IAEEE101 lab experiments 10-11.pdf" download="PDF_4_HERE" class="pdf-link">
+                IAEEE101 lab experiments 10-11.pdf
+            </a>
+        </div>
+    </div>
+</body>
+</html>
